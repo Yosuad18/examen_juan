@@ -17,6 +17,7 @@ export default function Carrito() {
         <button
           type="button"
           className="btn btn--primario"
+          
           onClick={() => navigate('/catalogo')}
         >
           Ir al catálogo
