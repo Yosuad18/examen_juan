@@ -1,6 +1,8 @@
 import tailwindcss from '@tailwindcss/vite'
 import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react' 
+import react from '@vitejs/plugin-react'
+
+const repositoryName = 'examen_juan'
 
 const githubPagesFallback = {
   name: 'github-pages-fallback',
@@ -19,7 +21,7 @@ const githubPagesFallback = {
 }
 
 export default defineConfig({
-  base: '/examen_juan/',
+  base: `/${repositoryName}/`,
   plugins: [
     react(),
     tailwindcss(),
